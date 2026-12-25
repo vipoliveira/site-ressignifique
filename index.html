@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ressignifique: apoio à reflexão pessoal no dia a dia</title>
+  <meta name="description" content="Ferramenta de apoio à reflexão pessoal no dia a dia. Em validação e em revisão clínica antes do lançamento. Não substitui cuidado profissional.">
+  <meta name="theme-color" content="#EEE5D6">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ressignifique">
+  <meta property="og:description" content="Ferramenta de apoio à reflexão pessoal no dia a dia. Em validação, com lista de espera para acesso antecipado.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232F4539'/%3E%3Cpath d='M5 15c6 0 6-6 11-6s5 6 11 6M5 22h22' fill='none' stroke='%23EEE5D6' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header wrap">
+    <p class="wordmark">
+      <svg viewBox="0 0 32 24" width="32" height="24" aria-hidden="true" focusable="false">
+        <path d="M2 12c7 0 7-9 14-9s7 9 14 9M2 20h28"/>
+      </svg>
+      Ressignifique
+    </p>
+    <a class="header-link" href="#lista">Lista de espera</a>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-content">
+        <p class="badge">Em validação — Acesso antecipado</p>
+        <h1 id="titulo">Um tempo para olhar de novo para o seu dia.</h1>
+        <p class="lede">O Ressignifique é uma ferramenta de apoio à reflexão pessoal no dia a dia. Você escreve sobre o que viveu e volta ao texto quando quiser.</p>
+        <div class="hero-action">
+          <a class="button" href="#lista">Entrar na lista de espera</a>
+          <p class="hero-note">Em revisão clínica antes do lançamento. Não substitui cuidado profissional. <a href="#aviso">Leia o aviso</a></p>
+        </div>
+      </div>
+
+      <!-- Linhas de caderno que viram relevo -->
+      <svg class="horizon" viewBox="0 0 1200 244" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 120H260C460 120 560 24 740 24S1000 120 1200 120"/>
+        <path d="M0 144H260C460 144 560 70 740 70S1000 144 1200 144"/>
+        <path d="M0 168H260C460 168 560 114 740 114S1000 168 1200 168"/>
+        <path d="M0 192H260C460 192 560 156 740 156S1000 192 1200 192"/>
+        <path d="M0 216H260C460 216 560 196 740 196S1000 216 1200 216"/>
+        <path d="M0 240H1200"/>
+      </svg>
+    </section>
+
+    <section class="how" aria-labelledby="como-titulo">
+      <div class="wrap how-grid">
+        <div class="how-intro">
+          <h2 id="como-titulo">Como vai funcionar</h2>
+          <p>O produto ainda está em construção. Esta é a ideia que estamos validando, e ela pode mudar.</p>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M6 26l1.5-6L21 6.500l4.500 4.500L12 24.500zM18 9.500l4.500 4.500M17 26h9"/></svg>
+            <div>
+              <h3>Escreva</h3>
+              <p>Registre um momento do seu dia em algumas linhas, com as suas palavras.</p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 9c-3-2.500-7-3-11-3v18c4 0 8 .5 11 3 3-2.500 7-3 11-3V6c-4 0-8 .5-11 3zM16 9v18"/></svg>
+            <div>
+              <h3>Releia</h3>
+              <p>Volte ao que escreveu em outro momento, com mais distância e sem pressa.</p>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 5h14v22l-7-5.500L9 27z"/></svg>
+            <div>
+              <h3>Guarde</h3>
+              <p>Anote o que quiser levar daquela leitura e deixe o resto para trás.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="notice" id="aviso" aria-labelledby="aviso-titulo">
+      <div class="wrap notice-grid">
+        <h2 id="aviso-titulo">Em revisão clínica antes do lançamento</h2>
+        <div class="notice-text">
+          <p class="notice-lead">O Ressignifique está passando por revisão clínica e só será aberto ao público depois dela.</p>
+          <p>Ele não substitui o cuidado de profissionais de saúde. Não faz diagnóstico, não oferece tratamento e não atende emergências.</p>
+          <p>Se você precisa de cuidado, procure um profissional. Se já faz acompanhamento, continue com ele.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="lista" aria-labelledby="lista-titulo">
+      <div class="wrap waitlist-grid">
+        <div class="waitlist-intro">
+          <h2 id="lista-titulo">Entre na lista de espera</h2>
+          <p>Vamos escrever para você quando o acesso antecipado abrir. Ainda não há data definida.</p>
+        </div>
+
+        <div class="waitlist-form">
+          <!-- action mailto: sem JavaScript, o e-mail digitado não vai parar na URL nem em log de servidor -->
+          <form id="waitlist-form" action="mailto:vinicius@vipoliveira.xyz?subject=Lista%20de%20espera%20do%20Ressignifique" method="post" enctype="text/plain">
+            <label for="email">Seu e-mail</label>
+            <div class="field-row">
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="email-error form-notice">
+              <button class="button" type="submit">Preparar mensagem</button>
+            </div>
+            <p class="field-error" id="email-error" hidden></p>
+            <p class="form-notice" id="form-notice"><strong>Nenhum servidor guarda seu e-mail ainda.</strong> O botão abre uma mensagem pronta no seu aplicativo de e-mail e copia o texto. Você só entra na lista depois de enviar a mensagem. Não inclua informações de saúde.</p>
+          </form>
+
+          <noscript>
+            <p class="form-notice">Se o botão não funcionar, escreva para <a href="mailto:vinicius@vipoliveira.xyz?subject=Lista%20de%20espera%20do%20Ressignifique">vinicius@vipoliveira.xyz</a>.</p>
+          </noscript>
+
+          <p class="status" id="form-status" role="status"></p>
+
+          <div class="result" id="result" hidden>
+            <h3>Falta enviar a mensagem</h3>
+            <p>Se o seu aplicativo de e-mail não abriu, envie o texto abaixo para <strong>vinicius@vipoliveira.xyz</strong>.</p>
+            <label for="message">Mensagem</label>
+            <textarea id="message" rows="6" readonly></textarea>
+            <div class="result-actions">
+              <button class="button button-quiet" id="copy-button" type="button">Copiar mensagem</button>
+              <a id="mail-link" href="mailto:vinicius@vipoliveira.xyz">Abrir o e-mail de novo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Ressignifique, um projeto em validação da vipoliveira labs.</p>
+      <p>Esta página não usa cookies nem rastreadores. Contato: <a href="mailto:vinicius@vipoliveira.xyz">vinicius@vipoliveira.xyz</a></p>
+    </div>
+  </footer>
+</body>
+</html>
